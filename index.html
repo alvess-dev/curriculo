@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Luis Rodrigues</title>
+    <style>
+        :root {
+            --primary-color: #1a252f;
+            --accent-color: #3498db;
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+        }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: var(--bg-color); 
+            color: var(--text-color); 
+            line-height: 1.6; 
+            margin: 0; 
+            padding: 0; 
+        }
+        header { 
+            background: var(--primary-color); 
+            color: white; 
+            padding: 3rem 0; 
+            text-align: center; 
+        }
+        header h1 { margin: 0; font-size: 2.5rem; letter-spacing: 1px; }
+        header p { margin: 10px 0 0; color: #bdc3c7; font-size: 1.1rem; }
+        .contact-links { margin-top: 15px; }
+        .contact-links a { 
+            color: var(--accent-color); 
+            text-decoration: none; 
+            margin: 0 10px; 
+            font-weight: bold;
+        }
+        .container { 
+            max-width: 850px; 
+            margin: 30px auto; 
+            padding: 30px; 
+            background: white; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+            border-radius: 8px; 
+        }
+        h2 { 
+            border-bottom: 2px solid var(--accent-color); 
+            padding-bottom: 8px; 
+            color: var(--primary-color); 
+            margin-top: 30px;
+        }
+        .section { margin-bottom: 25px; }
+        .item { margin-bottom: 20px; }
+        .item-title { font-weight: 700; color: var(--primary-color); font-size: 1.1rem; margin-bottom: 5px; }
+        .item-meta { font-size: 0.95rem; color: #7f8c8d; font-style: italic; margin-top: 0;}
+        .tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+        .tag { 
+            background: var(--accent-color); 
+            color: white; 
+            padding: 5px 12px; 
+            border-radius: 20px; 
+            font-size: 0.85rem; 
+            font-weight: 600;
+        }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>LUIS RODRIGUES</h1>
+        <p>Cientista de Dados</p>
+        <div class="contact-links">
+            <a href="mailto:luis.rodrigues.dev@gmail.com">luis.rodrigues.dev@gmail.com</a> |
+            <a href="https://github.com/alvess-dev" target="_blank">github.com/alvess-dev</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="section">
+            <h2>Resumo</h2>
+            <p>Profissional focado na resolução de problemas complexos de negócios através de dados e machine learning. Com sólida base analítica estruturada via pesquisa acadêmica em Inteligência Artificial, atuo na concepção e otimização de pipelines de dados eficientes, modelos preditivos e integrações de software escaláveis.</p>
+        </div>
+
+        <div class="section">
+            <h2>Formação Acadêmica</h2>
+            <div class="item">
+                <p class="item-title">Tecnologia em Análise e Desenvolvimento de Sistemas (ADS)</p>
+                <p class="item-meta">Instituto Federal de São Paulo (IFSP) - Câmpus Cubatão | Cursando</p>
+            </div>
+            <div class="item">
+                <p class="item-title">Técnico em Desenvolvimento de Sistemas</p>
+                <p class="item-meta">Escola Técnica Estadual (ETEC) | 01/2023 - 12/2025</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Pesquisa & Projetos</h2>
+            <div class="item">
+                <p class="item-title">Iniciação Científica em Inteligência Artificial</p>
+                <p class="item-meta">Universidade Católica de Santos | 09/2024 - 10/2025</p>
+                <ul>
+                    <li><strong>Fake News Classifier:</strong> Desenvolvimento sob orientação do Dr. José Fontebasso Neto.</li>
+                    <li>Engenharia de um pipeline leve e reprodutível focado na detecção de desinformação via algoritmo Naive Bayes proprietário e técnicas avançadas de NLP.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <p class="item-title">Projeto - Guarda-Roupa Virtual</p>
+                <ul>
+                    <li>Desenvolvimento de aplicação full-stack para gestão inteligente de vestuário.</li>
+                    <li>Integração com motores de recomendação alimentados por IA para sugerir combinações otimizadas baseadas em ocasiões de uso.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Stack Tecnológico</h2>
+            <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Machine Learning</span>
+                <span class="tag">NLP</span>
+                <span class="tag">Scikit-learn</span>
+                <span class="tag">Pandas & Matplotlib</span>
+                <span class="tag">Web Scraping</span>
+                <span class="tag">Java & Spring Boot</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">Docker</span>
+                <span class="tag">Git</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Conquistas</h2>
+            <ul>
+                <li>Medalha de ouro - Olimpíadas Brasileiras de Astronomia e Astronáutica (OBA) | 2022</li>
+                <li>Medalha de prata - Olimpíadas Brasileiras de Astronomia e Astronáutica (OBA) | 2021</li>
+                <li>Medalha de prata - Olimpíadas Brasileiras de Matemática Canguru | 2019</li>
+                <li>Medalha de bronze - Olimpíadas Brasileiras de Astronomia e Astronáutica (OBA) | 2025</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Idiomas</h2>
+            <p><strong>Inglês:</strong> Intermediário Avançado (Leitura técnica e documentação fluentes)</p>
+        </div>
+    </div>
+</body>
+</html>
